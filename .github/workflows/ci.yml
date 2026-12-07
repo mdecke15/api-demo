@@ -34,9 +34,6 @@ jobs:
       - name: Check PHP Syntax
         run: |
           find . -name "*.php" -exec php -l {} \;
-      - name: Let's divide by zero!
-        run: |
-           expr 1 / 0  # Unlike bc, this should return a non-zero exit code because this is bad math.
       
       - name: Build Container
         run: |
@@ -80,7 +77,7 @@ jobs:
       # Print your name.
       - name: Display your name.
         run: |
-          echo "My name is Melrose Decker
+          echo "My name is Melrose Decker"
       
       # Check for runtime errors.  Note that the log file is inside of the container running on the runner, not directly on the runner itself.
       - name: Copy the error log out of the container and check for any PHP errors in the log.
