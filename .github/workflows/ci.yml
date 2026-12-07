@@ -77,6 +77,11 @@ jobs:
         run: |
           chmod +x ./quotes-validate.sh; ./quotes-validate.sh
 
+      # Print your name.
+      - name: Display your name.
+        run: |
+          echo "My name is Melrose Decker
+      
       # Check for runtime errors.  Note that the log file is inside of the container running on the runner, not directly on the runner itself.
       - name: Copy the error log out of the container and check for any PHP errors in the log.
         run: |
